@@ -37,8 +37,9 @@ Beyond writing clean code, I love breaking down complex technical concepts and s
 ---
 
 ## 📊 GitHub Trophies
-🏆 [![Github Trophies](https://github-profile-trophy.vercel.app/?username=santhoshb6361&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+🏆 ## 🏆 GitHub Trophies
 
+[![trophy](https://gitshine.com/trophy?username=santhoshb6361&theme=onedark)](https://github.com/santhoshb6361)
 ---
 
 ## 📈 GitHub Statistics
