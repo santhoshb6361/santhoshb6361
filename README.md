@@ -1,5 +1,4 @@
- # Hi there! 👋 <img src="https://komarev.com/normal-badge.php?vname=santhoshb6361&theme=tokyonight" align="right" alt="santhoshb6361 profile views" />
-
+ # Hi there! 👋 <img src="https://komarev.com/ghpvc/?username=santhoshb6361&color=blueviolet&style=flat-square" alt="Profile Views"/>
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Software+Engineer;Continuous+Learner;Building+the+Future+with+Code" alt="Typing SVG" />
