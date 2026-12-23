@@ -32,7 +32,7 @@ Beyond writing clean code, I love breaking down complex technical concepts and s
 ### ☁️ Tools & Cloud Architecture
 🏷️ [![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)](https://azure.microsoft.com/)
 🏷️ [![AZ-900 Certified](https://img.shields.io/badge/AZ--900-Certified-blue?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
-
+🏷️ [![AZ-104 Certified](https://img.shields.io/badge/AZ--104-Azure_Administrator_Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/santhoshkumarB-0080/3DA15BF88693575E?sharingId=7895795A46983D19)
 ---
 
 ## 📊 GitHub Trophies
