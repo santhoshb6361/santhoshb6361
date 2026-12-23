@@ -36,7 +36,7 @@ Beyond writing clean code, I love breaking down complex technical concepts and s
 ---
 
 ## 📊 GitHub Trophies
-🏆 ## 🏆 GitHub Trophies
+🏆 GitHub Trophies
 
 [![trophy](https://gitshine.com/trophy?username=santhoshb6361&theme=onedark)](https://github.com/santhoshb6361)
 ---
